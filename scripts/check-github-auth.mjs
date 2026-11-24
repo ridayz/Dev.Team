@@ -7,6 +7,7 @@ try {
     encoding: "utf8",
     timeout: 15000,
     stdio: ["pipe", "pipe", "pipe"],
+    env: { ...process.env, GCM_INTERACTIVE: "never" },
   });
   const fields = {};
   for (const line of raw.split(/\r?\n/)) {
