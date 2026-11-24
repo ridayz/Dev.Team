@@ -66,5 +66,17 @@ Skills are loaded via the `skill` tool. `AGENTS.md` does not load skills — it 
 
 ## Status
 
-- **Pushed** to GitHub: `ridayz/Dev.Team` (branch `main`)
+- **HQ** di GitHub: `ridayz/Dev.Team` (branch `main`)
+- **Proyek** punya repo masing-masing:
+
+| Proyek | Repo |
+| --- | --- |
+| dark-fiber-core-manager | https://github.com/ridayz/dark-fiber-core-manager |
+| field-ops-dashboard | https://github.com/ridayz/field-ops-dashboard |
+| wifi-detector | https://github.com/ridayz/wifi-detector |
+| wifi-radar | https://github.com/ridayz/wifi-radar |
+| helpdesk-lokal | https://github.com/ridayz/helpdesk-lokal |
+| free-model-radar | https://github.com/ridayz/free-model-radar |
+
+- Login GitHub CLI (portable, tidak di `C:`): `D:\Tools\gh\bin\gh.exe`, config di `D:\Tools\gh\config`
 - Added: 2026-11-04
