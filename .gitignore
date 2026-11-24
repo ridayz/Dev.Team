@@ -32,4 +32,9 @@ __pycache__/
 
 # Proyek standalone (punya repo sendiri)
 projects/free-model-radar/
+projects/helpdesk-lokal/
+projects/dark-fiber-core-manager/
+projects/field-ops-dashboard/
+projects/wifi-detector/
+projects/wifi-radar/
 

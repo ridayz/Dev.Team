@@ -30,6 +30,31 @@
    ./scripts/index-projects.sh
    ```
 
+## Sinkron ke GitHub
+
+**Satu proyek = satu repo GitHub sendiri** (`ridayz/<nama-proyek>`). Dev.Team HQ hanya menyimpan aturan, skill, template, dan indeks proyek — bukan kode aplikasi.
+
+Di dalam folder proyek mana pun:
+
+```bash
+node scripts/sync.mjs -m "feat: tambah halaman login"   # commit + push
+node scripts/sync.mjs --dry-run                          # lihat dulu, tanpa commit
+node scripts/sync.mjs                                    # pesan commit otomatis
+node scripts/watch-sync.mjs                              # auto commit + push setelah 120 detik
+```
+
+`sync.mjs` akan: stage semua perubahan → tolak `.env`/`*.pem`/file > 20 MB → commit → `pull --rebase` → `push`.
+
+Proyek yang belum punya repo GitHub: jalankan dari folder proyek
+
+```bash
+node scripts/github-repo.mjs            # buat repo public + remote origin
+node scripts/github-repo.mjs --private  # kalau isinya data kerja
+node scripts/github-repo.mjs --check    # cek login GitHub saja
+```
+
+Alternatif ngoding langsung di browser: buka repo di GitHub, tekan `.` (github.dev) atau **Code → Codespaces**. Commit dari sana langsung masuk ke `main` tanpa `git push` lokal.
+
 ## Skills
 
 | ID | Purpose |
