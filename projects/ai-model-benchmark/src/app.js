@@ -684,6 +684,15 @@ function bindEvents() {
   $("agentName").addEventListener("input", (e) => {
     e.target.dataset.touched = "1";
   });
+  for (const btn of document.querySelectorAll(".preset-btn")) {
+    btn.addEventListener("click", () => {
+      $("endpoint").value = btn.dataset.endpoint || "";
+      $("agentName").value = btn.dataset.name || "";
+      $("agentName").dataset.touched = "1";
+      $("apiKey").focus();
+      showAlert("info", `Preset ${btn.dataset.name} diisi. Tempel API key lalu simpan.`);
+    });
+  }
   $("toggleKey").addEventListener("click", () => {
     const input = $("apiKey");
     input.type = input.type === "password" ? "text" : "password";

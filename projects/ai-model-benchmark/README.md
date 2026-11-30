@@ -51,7 +51,7 @@ Semua file ada di `D:\Dev.Team\projects\ai-model-benchmark`. Tidak ada yang ditu
 
 ## Cara pakai
 
-1. Buka kartu **Koneksi API** dan tempel endpoint base URL, misalnya:
+1. Buka kartu **Koneksi API**. Bisa klik **Preset cepat** (Groq, OpenRouter, Kilo, NVIDIA NIM) untuk mengisi endpoint otomatis, atau tempel endpoint base URL manual, misalnya:
    - OpenRouter: `https://openrouter.ai/api/v1`
    - OpenAI: `https://api.openai.com/v1`
    - Groq: `https://api.groq.com/openai/v1`
